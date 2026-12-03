@@ -1,19 +1,19 @@
 {
-  "updated_at_utc": "2026-10-22T18:07:21Z",
+  "updated_at_utc": "2026-12-03T17:43:54Z",
   "source": "U.S. Senate Electronic Financial Disclosure",
   "start_date": "2021-01-01",
-  "end_date": "2026-10-22",
-  "filings_total": 680,
-  "electronic_filings": 583,
+  "end_date": "2026-12-03",
+  "filings_total": 693,
+  "electronic_filings": 596,
   "paper_filings_deferred": 97,
   "unknown_format_filings": 0,
-  "electronic_transactions": 5069,
-  "latest_filing_date": "2026-10-21",
-  "latest_transaction_date": "2026-09-25",
+  "electronic_transactions": 5203,
+  "latest_filing_date": "2026-12-02",
+  "latest_transaction_date": "2026-11-16",
   "status_counts": {
-    "ok_reused": 581,
+    "ok_reused": 583,
     "paper_deferred": 97,
-    "ok": 2
+    "ok": 13
   },
   "filing_index_csv": "data/02_filing_index/senate_ptr_filing_index.csv",
   "transactions_csv": "data/03_transactions/senate_ptr_transactions_electronic.csv",
